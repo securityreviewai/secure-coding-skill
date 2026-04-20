@@ -1,0 +1,57 @@
+{
+  "name": "@securityreviewai/secure-coding-skill",
+  "version": "0.3.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Claude Code agent skill for secure coding across 15 stacks: 10 web frameworks (Spring, Django, Flask, FastAPI, Rails, React, Vue, Angular, Go, ASP.NET), 4 languages (C, C++, TypeScript, C#), and Terraform. Install via npx.",
+  "bin": {
+    "secure-coding-skill": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node bin/install.js --help > /dev/null && echo ok"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "agent-skill",
+    "secure-coding",
+    "security",
+    "owasp",
+    "spring",
+    "django",
+    "flask",
+    "fastapi",
+    "rails",
+    "react",
+    "vue",
+    "angular",
+    "golang",
+    "aspnet",
+    "c",
+    "cpp",
+    "typescript",
+    "csharp",
+    "terraform",
+    "iac"
+  ],
+  "author": "Abhay Bhargav",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/securityreviewai/secure-coding-skill"
+  },
+  "homepage": "https://github.com/securityreviewai/secure-coding-skill#readme",
+  "bugs": {
+    "url": "https://github.com/securityreviewai/secure-coding-skill/issues"
+  }
+}
